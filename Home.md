@@ -13,3 +13,4 @@ Dokumentation:
 * 23 april: Mitt projekt gick försvunnet då min dator lämnades in på reparation och då jag inte hade pushat mina commits, så stressade mest denna lektionen.
 * 30 april: Speedrunnade projektet under helgen och veckan. Gjorde en webshop där man som admin kan lägga till, edita och ta bort items, och där man som användare kan kolla på alla items och lägga in x antal i shoppingkorgen. Shoppingkorgen visas inte rätt ännu då jag inte har hämtat den informationen många-till-många relationen refererar till. 
 * 7 maj: Började fixa vissa post-routes så att de hänvisar till funktioner i en annan fil istället för att ta upp rader i app.rb. Fixade shoppingkorgen så att den hämtar informationen från det itemet som ligger där. 
+* 20 maj: Fixat before-block, YARDOC och MVC. Är mestadels färdig (dock hade jag velat css:a mer) 
